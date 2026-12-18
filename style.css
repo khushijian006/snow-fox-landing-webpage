@@ -41,12 +41,12 @@ html,body{
 
 #wrapper h1{
     color:  #5B4636;
-    font-size: 6rem;
+    font-size: 5rem;
     text-transform: uppercase;
 }
 
 #wrapper p{
-    font-size: 1.3rem;
+    font-size: 1rem;
 }
 
 #wrapper button{
